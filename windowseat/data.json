@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:24:48+00:00",
+ "generated": "2026-11-28T21:07:43+00:00",
  "today": "2026-11-28",
  "term": {
   "week": 14,
@@ -8,45 +8,7 @@
   "end": "2026-12-02",
   "daysToFinals": 4
  },
- "sky": {
-  "days": [
-   {
-    "date": "2026-11-28",
-    "code": 3,
-    "high": 65.8,
-    "low": 49.0,
-    "rainMax": 1
-   },
-   {
-    "date": "2026-11-29",
-    "code": 63,
-    "high": 61.3,
-    "low": 54.2,
-    "rainMax": 91
-   },
-   {
-    "date": "2026-11-30",
-    "code": 51,
-    "high": 62.7,
-    "low": 56.0,
-    "rainMax": 58
-   },
-   {
-    "date": "2026-12-01",
-    "code": 3,
-    "high": 62.8,
-    "low": 52.5,
-    "rainMax": 53
-   }
-  ],
-  "code": 3,
-  "dayCode": 3,
-  "temp": 51.9,
-  "high": 65.8,
-  "low": 49.0,
-  "rainMax": 1,
-  "wetUntil": null
- },
+ "sky": null,
  "player": {
   "level": 59,
   "xp": 0,
@@ -1980,5 +1942,7 @@
   "Property",
   "Youth Justice"
  ],
- "errors": []
+ "errors": [
+  "weather: HTTP Error 429: Too Many Requests"
+ ]
 }
