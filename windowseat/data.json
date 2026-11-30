@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:21:55+00:00",
+ "generated": "2026-11-30T22:45:52+00:00",
  "today": "2026-11-30",
  "term": {
   "week": 14,
@@ -8,7 +8,45 @@
   "end": "2026-12-02",
   "daysToFinals": 2
  },
- "sky": null,
+ "sky": {
+  "days": [
+   {
+    "date": "2026-11-30",
+    "code": 65,
+    "high": 59.8,
+    "low": 54.6,
+    "rainMax": 26
+   },
+   {
+    "date": "2026-12-01",
+    "code": 53,
+    "high": 58.8,
+    "low": 49.7,
+    "rainMax": 48
+   },
+   {
+    "date": "2026-12-02",
+    "code": 3,
+    "high": 61.7,
+    "low": 47.4,
+    "rainMax": 1
+   },
+   {
+    "date": "2026-12-03",
+    "code": 80,
+    "high": 55.5,
+    "low": 49.7,
+    "rainMax": 81
+   }
+  ],
+  "code": 3,
+  "dayCode": 65,
+  "temp": 59.3,
+  "high": 59.8,
+  "low": 54.6,
+  "rainMax": 26,
+  "wetUntil": null
+ },
  "player": {
   "level": 59,
   "xp": 0,
@@ -1942,7 +1980,5 @@
   "Property",
   "Youth Justice"
  ],
- "errors": [
-  "weather: <urlopen error _ssl.c:994: The handshake operation timed out>"
- ]
+ "errors": []
 }
