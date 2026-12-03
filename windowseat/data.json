@@ -1,51 +1,51 @@
 {
- "generated": "2026-12-02T09:12:55+00:00",
- "today": "2026-12-02",
+ "generated": "2026-12-03T11:33:08+00:00",
+ "today": "2026-12-03",
  "term": {
   "week": 14,
   "of": 14,
   "start": "2026-08-17",
   "end": "2026-12-02",
-  "daysToFinals": 0
+  "daysToFinals": -1
  },
  "sky": {
   "days": [
    {
-    "date": "2026-12-02",
-    "code": 3,
-    "high": 61.3,
-    "low": 48.7,
-    "rainMax": 2
-   },
-   {
     "date": "2026-12-03",
-    "code": 53,
-    "high": 55.8,
-    "low": 48.8,
-    "rainMax": 86
+    "code": 63,
+    "high": 55.7,
+    "low": 46.6,
+    "rainMax": 80
    },
    {
     "date": "2026-12-04",
-    "code": 53,
-    "high": 59.4,
-    "low": 44.8,
-    "rainMax": 16
+    "code": 3,
+    "high": 57.2,
+    "low": 46.0,
+    "rainMax": 24
    },
    {
     "date": "2026-12-05",
     "code": 3,
+    "high": 59.9,
+    "low": 43.2,
+    "rainMax": 0
+   },
+   {
+    "date": "2026-12-06",
+    "code": 3,
     "high": 58.7,
-    "low": 43.0,
-    "rainMax": 2
+    "low": 44.9,
+    "rainMax": 8
    }
   ],
-  "code": 0,
-  "dayCode": 3,
-  "temp": 52.0,
-  "high": 61.3,
-  "low": 48.7,
-  "rainMax": 2,
-  "wetUntil": null
+  "code": 3,
+  "dayCode": 63,
+  "temp": 50.2,
+  "high": 55.7,
+  "low": 46.6,
+  "rainMax": 80,
+  "wetUntil": "2026-12-03T12:00"
  },
  "player": {
   "level": 59,
@@ -129,43 +129,12 @@
    }
   ]
  },
- "next": {
-  "title": "Property 43 — REVIEW SESSION",
-  "course": "Property",
-  "date": "2026-12-02",
-  "session": 43,
-  "reading": "Review session (Wed Dec 2, 11:20). Final exam Sat Dec 5, 8:30am — 4 hrs, in-class, closed book, 85 pts.",
-  "prepped": true,
-  "status": "not merged",
-  "url": "https://app.notion.com/p/Property-43-REVIEW-SESSION-3c6063496baf811e9c6cd78d676dfb6a"
- },
- "upcoming": [
-  {
-   "title": "Property 43 — REVIEW SESSION",
-   "course": "Property",
-   "date": "2026-12-02",
-   "session": 43,
-   "reading": "Review session (Wed Dec 2, 11:20). Final exam Sat Dec 5, 8:30am — 4 hrs, in-class, closed book, 85 pts.",
-   "prepped": true,
-   "status": "not merged",
-   "url": "https://app.notion.com/p/Property-43-REVIEW-SESSION-3c6063496baf811e9c6cd78d676dfb6a"
-  }
- ],
- "ahead": [
-  {
-   "title": "Property 43 — REVIEW SESSION",
-   "course": "Property",
-   "date": "2026-12-02",
-   "session": 43,
-   "reading": "Review session (Wed Dec 2, 11:20). Final exam Sat Dec 5, 8:30am — 4 hrs, in-class, closed book, 85 pts.",
-   "prepped": true,
-   "status": "not merged",
-   "url": "https://app.notion.com/p/Property-43-REVIEW-SESSION-3c6063496baf811e9c6cd78d676dfb6a"
-  }
- ],
- "aheadUntil": "2026-12-10",
+ "next": null,
+ "upcoming": [],
+ "ahead": [],
+ "aheadUntil": "2026-12-11",
  "backlog": {
-  "Property": 9,
+  "Property": 10,
   "LRW": 5,
   "Evidence": 10,
   "Youth Justice": 1,
@@ -1893,7 +1862,7 @@
   "overdue": 0,
   "dueSoon": 2,
   "graded": 2,
-  "unmerged": 26,
+  "unmerged": 27,
   "courses": 6,
   "cases": 180,
   "reserve": 114
