@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:10:09+00:00",
+ "generated": "2026-12-04T23:11:44+00:00",
  "today": "2026-12-04",
  "term": {
   "week": 14,
@@ -13,38 +13,38 @@
    {
     "date": "2026-12-04",
     "code": 45,
-    "high": 56.5,
+    "high": 57.5,
     "low": 43.7,
-    "rainMax": 11
+    "rainMax": 8
    },
    {
     "date": "2026-12-05",
     "code": 3,
-    "high": 57.9,
-    "low": 41.6,
+    "high": 58.0,
+    "low": 41.5,
     "rainMax": 1
    },
    {
     "date": "2026-12-06",
-    "code": 3,
-    "high": 57.0,
-    "low": 45.4,
-    "rainMax": 11
+    "code": 51,
+    "high": 58.3,
+    "low": 44.2,
+    "rainMax": 14
    },
    {
     "date": "2026-12-07",
     "code": 0,
-    "high": 60.7,
-    "low": 42.7,
+    "high": 59.9,
+    "low": 42.8,
     "rainMax": 0
    }
   ],
-  "code": 3,
+  "code": 0,
   "dayCode": 45,
-  "temp": 45.9,
-  "high": 56.5,
+  "temp": 54.5,
+  "high": 57.5,
   "low": 43.7,
-  "rainMax": 11,
+  "rainMax": 8,
   "wetUntil": null
  },
  "player": {
