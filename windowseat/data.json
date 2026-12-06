@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-06T02:34:21+00:00",
- "today": "2026-12-05",
+ "generated": "2026-12-06T10:51:49+00:00",
+ "today": "2026-12-06",
  "term": {
   "week": 14,
   "of": 14,
   "start": "2026-08-17",
   "end": "2026-12-02",
-  "daysToFinals": -3
+  "daysToFinals": -4
  },
  "sky": {
   "days": [
    {
-    "date": "2026-12-05",
-    "code": 3,
-    "high": 57.5,
-    "low": 39.1,
-    "rainMax": 0
-   },
-   {
     "date": "2026-12-06",
     "code": 3,
-    "high": 54.9,
+    "high": 54.7,
     "low": 42.2,
     "rainMax": 1
    },
    {
     "date": "2026-12-07",
     "code": 3,
-    "high": 58.6,
-    "low": 41.3,
+    "high": 56.5,
+    "low": 40.6,
     "rainMax": 0
    },
    {
     "date": "2026-12-08",
     "code": 3,
-    "high": 63.5,
-    "low": 44.0,
+    "high": 64.1,
+    "low": 44.4,
+    "rainMax": 0
+   },
+   {
+    "date": "2026-12-09",
+    "code": 0,
+    "high": 65.2,
+    "low": 46.2,
     "rainMax": 0
    }
   ],
-  "code": 3,
+  "code": 0,
   "dayCode": 3,
-  "temp": 50.5,
-  "high": 57.5,
-  "low": 39.1,
-  "rainMax": 0,
+  "temp": 44.9,
+  "high": 54.7,
+  "low": 42.2,
+  "rainMax": 1,
   "wetUntil": null
  },
  "player": {
@@ -132,7 +132,7 @@
  "next": null,
  "upcoming": [],
  "ahead": [],
- "aheadUntil": "2026-12-13",
+ "aheadUntil": "2026-12-14",
  "backlog": {
   "Property": 10,
   "LRW": 5,
@@ -1797,7 +1797,7 @@
    "due": "2026-12-05",
    "type": "graded",
    "weight": "85 points",
-   "overdue": false,
+   "overdue": true,
    "url": "https://app.notion.com/p/Property-final-exam-3c6063496baf81ff8540c0e6594cf80a"
   },
   {
@@ -1844,7 +1844,7 @@
    "due": "2026-12-05",
    "type": "graded",
    "weight": "85 points",
-   "overdue": false,
+   "overdue": true,
    "url": "https://app.notion.com/p/Property-final-exam-3c6063496baf81ff8540c0e6594cf80a"
   },
   {
@@ -1859,7 +1859,7 @@
  ],
  "counts": {
   "open": 5,
-  "overdue": 0,
+  "overdue": 1,
   "dueSoon": 2,
   "graded": 2,
   "unmerged": 27,
