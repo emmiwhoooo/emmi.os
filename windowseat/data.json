@@ -1,49 +1,49 @@
 {
- "generated": "2026-12-08T07:57:36+00:00",
- "today": "2026-12-07",
+ "generated": "2026-12-08T19:59:06+00:00",
+ "today": "2026-12-08",
  "term": {
   "week": 14,
   "of": 14,
   "start": "2026-08-17",
   "end": "2026-12-02",
-  "daysToFinals": -5
+  "daysToFinals": -6
  },
  "sky": {
   "days": [
    {
-    "date": "2026-12-07",
-    "code": 0,
-    "high": 57.5,
-    "low": 37.8,
+    "date": "2026-12-08",
+    "code": 3,
+    "high": 59.4,
+    "low": 39.1,
     "rainMax": 0
    },
    {
-    "date": "2026-12-08",
-    "code": 0,
-    "high": 58.3,
-    "low": 42.4,
-    "rainMax": 1
-   },
-   {
     "date": "2026-12-09",
-    "code": 3,
-    "high": 65.0,
-    "low": 44.5,
+    "code": 0,
+    "high": 62.4,
+    "low": 44.0,
     "rainMax": 1
    },
    {
     "date": "2026-12-10",
     "code": 3,
-    "high": 62.1,
-    "low": 48.0,
-    "rainMax": 16
+    "high": 62.5,
+    "low": 43.8,
+    "rainMax": 27
+   },
+   {
+    "date": "2026-12-11",
+    "code": 51,
+    "high": 56.0,
+    "low": 46.9,
+    "rainMax": 27
    }
   ],
   "code": 0,
-  "dayCode": 0,
-  "temp": 44.3,
-  "high": 57.5,
-  "low": 37.8,
+  "dayCode": 3,
+  "temp": 56.4,
+  "high": 59.4,
+  "low": 39.1,
   "rainMax": 0,
   "wetUntil": null
  },
@@ -132,7 +132,7 @@
  "next": null,
  "upcoming": [],
  "ahead": [],
- "aheadUntil": "2026-12-15",
+ "aheadUntil": "2026-12-16",
  "backlog": {
   "Property": 10,
   "LRW": 5,
@@ -1806,7 +1806,7 @@
    "due": "2026-12-07",
    "type": "graded",
    "weight": "",
-   "overdue": false,
+   "overdue": true,
    "url": "https://app.notion.com/p/Evidence-final-exam-3c6063496baf81aaad0bc2f8fd05da3a"
   },
   {
@@ -1853,13 +1853,13 @@
    "due": "2026-12-07",
    "type": "graded",
    "weight": "",
-   "overdue": false,
+   "overdue": true,
    "url": "https://app.notion.com/p/Evidence-final-exam-3c6063496baf81aaad0bc2f8fd05da3a"
   }
  ],
  "counts": {
   "open": 5,
-  "overdue": 1,
+  "overdue": 2,
   "dueSoon": 2,
   "graded": 2,
   "unmerged": 27,
