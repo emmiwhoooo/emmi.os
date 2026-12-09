@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:59:06+00:00",
+ "generated": "2026-12-09T04:33:40+00:00",
  "today": "2026-12-08",
  "term": {
   "week": 14,
@@ -13,36 +13,36 @@
    {
     "date": "2026-12-08",
     "code": 3,
-    "high": 59.4,
+    "high": 60.0,
     "low": 39.1,
     "rainMax": 0
    },
    {
     "date": "2026-12-09",
     "code": 0,
-    "high": 62.4,
-    "low": 44.0,
-    "rainMax": 1
+    "high": 62.3,
+    "low": 43.5,
+    "rainMax": 0
    },
    {
     "date": "2026-12-10",
     "code": 3,
-    "high": 62.5,
-    "low": 43.8,
-    "rainMax": 27
+    "high": 60.0,
+    "low": 43.5,
+    "rainMax": 12
    },
    {
     "date": "2026-12-11",
     "code": 51,
     "high": 56.0,
     "low": 46.9,
-    "rainMax": 27
+    "rainMax": 12
    }
   ],
   "code": 0,
   "dayCode": 3,
-  "temp": 56.4,
-  "high": 59.4,
+  "temp": 48.4,
+  "high": 60.0,
   "low": 39.1,
   "rainMax": 0,
   "wetUntil": null
