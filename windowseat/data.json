@@ -1,51 +1,51 @@
 {
- "generated": "2027-01-01T02:58:24+00:00",
- "today": "2026-12-31",
+ "generated": "2027-01-01T10:42:17+00:00",
+ "today": "2027-01-01",
  "term": {
   "week": 14,
   "of": 14,
   "start": "2026-08-17",
   "end": "2026-12-02",
-  "daysToFinals": -29
+  "daysToFinals": -30
  },
  "sky": {
   "days": [
    {
-    "date": "2026-12-31",
-    "code": 63,
-    "high": 54.6,
-    "low": 47.0,
-    "rainMax": 77
-   },
-   {
     "date": "2027-01-01",
-    "code": 53,
-    "high": 53.1,
-    "low": 46.0,
-    "rainMax": 14
+    "code": 51,
+    "high": 51.4,
+    "low": 44.8,
+    "rainMax": 53
    },
    {
     "date": "2027-01-02",
-    "code": 51,
-    "high": 54.0,
-    "low": 45.9,
-    "rainMax": 96
+    "code": 55,
+    "high": 52.8,
+    "low": 45.4,
+    "rainMax": 85
    },
    {
     "date": "2027-01-03",
-    "code": 80,
-    "high": 53.8,
-    "low": 46.8,
+    "code": 81,
+    "high": 56.7,
+    "low": 45.2,
     "rainMax": 100
+   },
+   {
+    "date": "2027-01-04",
+    "code": 3,
+    "high": 56.9,
+    "low": 45.2,
+    "rainMax": 58
    }
   ],
-  "code": 3,
-  "dayCode": 63,
-  "temp": 49.2,
-  "high": 54.6,
-  "low": 47.0,
-  "rainMax": 77,
-  "wetUntil": "2026-12-31T09:00"
+  "code": 2,
+  "dayCode": 51,
+  "temp": 45.2,
+  "high": 51.4,
+  "low": 44.8,
+  "rainMax": 53,
+  "wetUntil": "2027-01-01T14:00"
  },
  "player": {
   "level": 59,
@@ -132,7 +132,7 @@
  "next": null,
  "upcoming": [],
  "ahead": [],
- "aheadUntil": "2027-01-08",
+ "aheadUntil": "2027-01-09",
  "backlog": {
   "Property": 10,
   "LRW": 5,
